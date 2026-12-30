@@ -9,7 +9,41 @@
 </head>
 <body>
 <tw-story><noscript><tw-noscript>JavaScript needs to be enabled to play Surviving a Toxic Workplace, Episode 1: The Bleeding Kid Clause.</tw-noscript></noscript></tw-story>
-<tw-storydata name="Surviving a Toxic Workplace, Episode 1: The Bleeding Kid Clause" startnode="2" creator="Twine" creator-version="2.12.1" format="Harlowe" format-version="3.3.9" ifid="8F3C2A6E-4B1D-4E7A-9C5F-2D8B6A1E7F43" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css"></style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-passagedata pid="1" name="Meters" tags="header" position="25,25" size="100,100">(unless: (passage:)&#39;s name is &quot;Start&quot;)[&#39;&#39;Standing:&#39;&#39; $standing   |   &#39;&#39;Self-Worth:&#39;&#39; $worth
+<tw-storydata name="Surviving a Toxic Workplace, Episode 1: The Bleeding Kid Clause" startnode="2" creator="Twine" creator-version="2.12.1" format="Harlowe" format-version="3.3.9" ifid="8F3C2A6E-4B1D-4E7A-9C5F-2D8B6A1E7F43" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">/* Look of the sim. In Twine this lives under Story > Stylesheet. */
+html, body, tw-story { background-color: #16202b; }
+html { -webkit-text-size-adjust: 100%; }
+tw-story {
+  color: #edf1f5;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 18px; line-height: 1.55;
+  box-sizing: border-box; padding: 32px 20px 64px;
+}
+tw-passage, tw-sidebar { box-sizing: border-box; width: 100%; max-width: 620px; margin-left: auto; margin-right: auto; }
+tw-sidebar { position: static; display: flex; flex-direction: row; padding: 0; }
+tw-story hr { border: 0; height: 1px; background: #3a4a5b; margin: 12px 0 20px; }
+
+/* Choices as buttons */
+tw-expression[name="link-goto"], tw-expression[name="link"] { display: block; margin: 12px 0; }
+tw-expression[name="link-goto"] + br, tw-expression[name="link"] + br { display: none; }
+tw-link, .enchantment-link {
+  display: block; box-sizing: border-box; width: 100%; min-height: 48px; padding: 13px 18px;
+  background: #24384c; color: #fff; border: 1px solid #5f7f9e; border-radius: 10px;
+  font-weight: 600; line-height: 1.4; text-align: left; cursor: pointer;
+  transition: background-color .15s;
+}
+tw-link:hover, .enchantment-link:hover { background: #31506c; color: #fff; }
+tw-link:active, .enchantment-link:active { background: #3d6485; color: #fff; }
+tw-link:focus-visible { outline: 3px solid #ffd166; outline-offset: 2px; }
+
+/* Tighter spacing: small undo arrow, no stray blank lines */
+tw-sidebar { height: auto; min-height: 44px; margin-top: 0; margin-bottom: 8px; }
+tw-icon { height: auto; margin: 0; font-size: 30px; line-height: 44px; min-width: 44px; opacity: .6; }
+tw-icon[style*="hidden"] { min-width: 0; }
+tw-story ul { margin: 12px 0; padding-left: 24px; }
+ul + br, ul + tw-consecutive-br { display: none; }
+tw-expression[name="if"] + br, tw-expression[name="elseif"] + br, tw-expression[name="else"] + br,
+tw-expression[name="else-if"] + br, tw-hook + br, tw-expression[name="set"] + br { display: none; }
+</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-passagedata pid="1" name="Meters" tags="header" position="25,25" size="100,100">(unless: (passage:)&#39;s name is &quot;Start&quot;)[&#39;&#39;Standing:&#39;&#39; $standing   |   &#39;&#39;Self-Worth:&#39;&#39; $worth
 ----
 ]</tw-passagedata><tw-passagedata pid="2" name="Start" tags="" position="150,25" size="100,100">(set: $standing to 5)(set: $worth to 5)(set: $exit to &quot;&quot;)&#39;&#39;Surviving a Toxic Workplace&#39;&#39;
 //Episode 1: The Bleeding Kid Clause//
